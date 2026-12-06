@@ -1,0 +1,8 @@
+# The disc is copyrighted: never in the repository
+*.bin
+*.iso
+*.cue
+*.img
+.DS_Store
+package/
+*.zip
