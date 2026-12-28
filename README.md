@@ -8,7 +8,7 @@ the game has not a single line of text to read. This patch adds **English subtit
 spoken line, translated directly from the original Japanese dialogue, and translates all the
 Japanese graphics in the game.
 
-**Version 1.0 — December 6, 2026.** Download the patch from the [Releases](../../releases) page
+**Version 1.1 — December 28, 2026.** Download the patch from the [Releases](../../releases) page
 or from the [`patch`](patch) folder.
 
 | | | |
@@ -44,10 +44,10 @@ The disc is not included and never will be.
 
 | | |
 |---|---|
-| Size | 390,700,128 bytes |
-| CRC32 | `EED2383F` |
-| MD5 | `960E3013D6A0DC842F49C05A88DD33AC` |
-| SHA-1 | `DA57DF08E878B2F3CB5F7F3851EE66228E80E6FB` |
+| Size | 391,302,240 bytes |
+| CRC32 | `0370BE60` |
+| MD5 | `94E31C7F4610B023479F999F1A12B304` |
+| SHA-1 | `4D89E5A8CE5893BC6AEDF199F2A4276456B52F90` |
 
 3. Use the English `.cue` file included in the release zip, or write one like this:
 
@@ -71,6 +71,9 @@ but it has not been tested on original hardware yet: reports are welcome in the
 - Title menu (Story, Versus, Options) and the game level option.
 - The password screen with the names of the pressure points and "Strike the pressure points!".
 - The fights: fighter names, the gauges (Skill, Charge, Aura), the VS screen.
+- The technique menu during fights and the fighter select screen.
+- The fighters' lines: on selection, during attacks and on victory (subtitled).
+- The end-of-chapter and castle cards, the new challenger notice.
 - The ending credits, redrawn in English, and "The End" in place of the final kanji.
 
 Graphics that were already in English in the original game (New Game, Pass Word, Press Start
@@ -78,11 +81,23 @@ Button, the options, Winner, Continue? Yes No, Life, Pause) are left as they wer
 
 Passwords work as in the original game.
 
+## New in 1.1
+
+- Translated the in-fight technique menu, which was still in Japanese.
+- Subtitles in the animated fight scenes and for the fighters' lines.
+- Added missing story lines, including the opening narration.
+- Translated the fighter select screen, the end-of-chapter and castle cards and the new challenger notice.
+- Dialogue reviewed and corrected.
+
+Apply the patch to the original Japanese disc, not to one already patched with 1.0. Passwords still
+work; emulator save states made with 1.0 should not be used.
+
 ## The text
 
 The [`text`](text) folder contains the English script:
 
 - `chapter-1.txt` … `chapter-6.txt` — all the subtitles, in the order they appear.
+- `battle-lines.txt` — the lines spoken in battle.
 - `fighters.txt` — the fighter names.
 - `credits.txt` — the ending credits.
 
