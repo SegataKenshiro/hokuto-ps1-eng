@@ -59,9 +59,8 @@ FILE "Hokuto no Ken (Japan) (English).bin" BINARY
 
 The English disc is slightly longer than the original: this is normal.
 
-Tested with the Mednafen emulator. The disc is meant to work on a real PlayStation too (burned),
-but it has not been tested on original hardware yet: reports are welcome in the
-[Issues](../../issues).
+Tested on a real PlayStation and with the Mednafen emulator: all six chapters and the ending
+checked on screen. Reports are welcome in the [Issues](../../issues).
 
 ## What is translated
 
