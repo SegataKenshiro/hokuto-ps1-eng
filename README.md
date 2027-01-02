@@ -113,3 +113,7 @@ The [`text`](text) folder contains the English script:
 
 Free fan work, not affiliated with Banpresto, Bandai Namco, Toei Animation or the rights holders
 of Hokuto no Ken.
+
+## Support me
+
+My work is free and always will be, but if you feel like it, you can buy me a coffee on [Ko-fi](https://ko-fi.com/segatakenshiro)!
